@@ -132,17 +132,33 @@ img{display:block}
 </div>
 </article>
 
-<article style="display: flex; flex-wrap: wrap; gap: 40px; padding-bottom: 80px; margin-bottom: 80px; border-bottom: 1px solid #222A33">
-<div style="flex: 1 1 480px; min-width: 0">
+<article style="padding-bottom: 80px; margin-bottom: 80px; border-bottom: 1px solid #222A33">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; margin-bottom: 32px">
+<div style="flex: 1 1 440px; min-width: 0">
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">P-04 · MAY 2026 · INDIVIDUAL</div>
 <h3 style="margin: 12px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; line-height: 1.15">Assistive Platform Tool Adapter</h3>
-<p style="margin: 0 0 20px; color: #FF7A1A; font-weight: 500">My role: sole designer, concept to print</p>
-<p style="margin: 0 0 16px; color: #C3CCD6">A two-part adapter that lets someone use a tool one-handed on an octagonal universal platform. It only works if it is easy to engage with a limited grip, so that drove the whole design.</p>
-<p style="margin: 0; color: #C3CCD6">I modeled both parts around the platform geometry, then tuned slicing settings and print orientation to get more shear strength and better layer adhesion where the part takes load.</p>
+<p style="margin: 0 0 20px; color: #FF7A1A; font-weight: 500">My role: sole designer, concept to CAD</p>
+<p style="margin: 0 0 16px; color: #C3CCD6">We were given a wearable platform, a tool adapter and a slide lock, and had to design an attachment that plugs into it. Every attachment connects through the same octagonal socket, so tools can be swapped on one wearable.</p>
+<p style="margin: 0; color: #C3CCD6">My first version was a plate and an octagonal plug that didn't hold anything. I redesigned it into a utensil holder for someone who can't grip a spoon or fork well. It's one printed part: the plug on the bottom, a slot for the handle on top.</p>
 </div>
+<ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; color: #C3CCD6">
+<li style="padding-left: 22px; position: relative"><span style="position: absolute; left: 0; color: #FF7A1A">→</span>Kept the plug at 21.4 mm across flats, the same as my first version, and added a lead-in chamfer so it lines up with one hand.</li>
+<li style="padding-left: 22px; position: relative"><span style="position: absolute; left: 0; color: #FF7A1A">→</span>The eight flat sides stop it spinning in the socket, so the utensil stays pointed the right way.</li>
+<li style="padding-left: 22px; position: relative"><span style="position: absolute; left: 0; color: #FF7A1A">→</span>A spring tongue in the top wall has a bump that pins the handle. Press the pad to swap utensils, no tools needed.</li>
+<li style="padding-left: 22px; position: relative"><span style="position: absolute; left: 0; color: #FF7A1A">→</span>The slot takes handles up to 15 mm wide and 4.5 mm thick, with chamfered ends so the handle slides in easily.</li>
+<li style="padding-left: 22px; position: relative"><span style="position: absolute; left: 0; color: #FF7A1A">→</span>Set up to print plug-down, so the layers run along the tongue, which is the part that has to flex.</li>
+</ul>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 16px; margin-bottom: 32px">
+<figure style="margin: 0; grid-column: 1 / -1; min-width: 0"><div style="background: #C3CBD5; border-radius: 8px; border: 1px solid #2B3541; overflow: hidden"><img loading="lazy" src="adapter-wearable.jpg" alt="The given wearable: tool adapter cradle and slide lock in SOLIDWORKS" style="width: 100%; aspect-ratio: 1070 / 430; object-fit: contain"></div><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">The wearable we had to design around: tool adapter and slide lock</figcaption></figure>
+<figure style="margin: 0"><div style="background: #C3CBD5; border-radius: 8px; border: 1px solid #2B3541; overflow: hidden"><img loading="lazy" src="adapter-holder-cad.jpg" alt="Utensil holder attachment in SOLIDWORKS showing the octagonal plug and the handle slot" style="width: 100%; aspect-ratio: 4 / 3; object-fit: contain"></div><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Utensil holder: octagonal plug fits the wearable, the handle slides into the slot</figcaption></figure>
+<figure style="margin: 0"><div style="background: #C3CBD5; border-radius: 8px; border: 1px solid #2B3541; overflow: hidden"><img loading="lazy" src="adapter-holder-tongue.jpg" alt="Top of the utensil holder showing the spring tongue and press pad" style="width: 100%; aspect-ratio: 4 / 3; object-fit: contain"></div><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Spring tongue holds the handle. Press the pad to release it.</figcaption></figure>
+</div>
+<div style="display: flex">
 <div style="flex: 1 1 400px; min-width: 0; border: 1px solid #2B3541; border-radius: 8px; padding: 28px; background: #131820">
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; color: #FF7A1A">ALSO · FLUID &amp; THERMAL MODELING · APR – JUN 2026</div>
 <p style="margin: 14px 0 0; color: #C3CCD6">MATLAB models for pipe friction factors, minor head losses and flow rates in fluid circuits, plus convective heat transfer and heat exchanger efficiency curves, checked against empirical standards. Size it with numbers first, then build it.</p>
+</div>
 </div>
 </article>
 
