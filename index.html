@@ -63,7 +63,7 @@ img{display:block}
 
 <main id="work" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px 24px">
 <p style="margin: 0 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.14em; color: #FF7A1A">01 / SELECTED WORK</p>
-<h2 style="margin: 0 0 64px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.1">Five builds. What worked, what didn't, and the numbers behind them.</h2>
+<h2 style="margin: 0 0 64px; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.1">Four design builds and the hands-on work behind them. What worked, what didn't, and the numbers.</h2>
 
 <article style="display: flex; flex-wrap: wrap; gap: 40px; padding-bottom: 80px; margin-bottom: 80px; border-bottom: 1px solid #222A33">
 <div style="flex: 1 1 440px; min-width: 0">
@@ -87,7 +87,7 @@ img{display:block}
 <dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: #222A33; border: 1px solid #222A33; border-radius: 8px; overflow: hidden; font-size: 14px">
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">MOTOR</dt><dd style="margin: 4px 0 0">DFRobot 634, 43.8:1, 251 RPM, 12 V</dd></div>
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">TORQUE NEEDED vs STALL</dt><dd style="margin: 4px 0 0">0.8 N·m worst case per wheel vs 1.76 N·m stall</dd></div>
-<div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">SPEED</dt><dd style="margin: 4px 0 0">Target 1 ft/s, about 2.3 ft/s in the worst case</dd></div>
+<div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">SPEED</dt><dd style="margin: 4px 0 0">Target ≥ 1 ft/s; about 2.3 ft/s under worst-case load (5.4 ft/s no-load)</dd></div>
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">DRIVERS</dt><dd style="margin: 4px 0 0">2× BTS7960 with an Arduino Uno</dd></div>
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">WHEELS</dt><dd style="margin: 4px 0 0">125 mm printed rims, TPU tires</dd></div>
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">BASE</dt><dd style="margin: 4px 0 0">12 × 18 in plywood, McMaster caster</dd></div>
@@ -125,10 +125,10 @@ img{display:block}
 <div style="flex: 1 1 480px; min-width: 0">
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">P-03 · APR – JUN 2025 · DESIGN PROJECT, TEAM</div>
 <h3 style="margin: 12px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; line-height: 1.15">Small-Scale Carpet Cleaner</h3>
-<p style="margin: 0 0 20px; color: #FF7A1A; font-weight: 500">My role: belt drive, prototype iteration, validation testing</p>
-<p style="margin: 0 0 16px; color: #C3CCD6">A low-cost spot cleaner. Honest version: it never cleaned reliably. The hard problems were mechanical. We couldn't get enough brush torque without the belt slipping, and the vacuum path kept leaking in such a small package.</p>
-<p style="margin: 0 0 20px; color: #C3CCD6">I worked through belt ratios in SOLIDWORKS, tested the drive and the sealing, found where the power was going, and changed both. It still wasn't good enough by the deadline. What I took from it was how to test a prototype and find the real cause of a failure instead of guessing.</p>
-<div style="padding: 16px 18px; border-left: 3px solid #FF7A1A; background: #131820; border-radius: 0 6px 6px 0; font-size: 15px; color: #C3CCD6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.08em; color: #9AA7B4; display: block; margin-bottom: 4px">LESSON</span>Belt slip and leaks taught me more than the parts that worked first time.</div>
+<p style="margin: 0 0 20px; color: #FF7A1A; font-weight: 500">My role: belt drive design, mechanical prototype build</p>
+<p style="margin: 0 0 16px; color: #C3CCD6">A low-cost spot cleaner in a compact box chassis. My part was the mechanical side: a belt-driven brush, the vacuum path and the chassis layout, all packed into a small footprint.</p>
+<p style="margin: 0 0 20px; color: #C3CCD6">I worked through belt ratios in SOLIDWORKS to get more brush torque, and laid out the vacuum path and seals to fit the package. The mechanical build came together, but the electrical was never integrated, so the full system could not be powered up and tested by the deadline.</p>
+<div style="padding: 16px 18px; border-left: 3px solid #FF7A1A; background: #131820; border-radius: 0 6px 6px 0; font-size: 15px; color: #C3CCD6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.08em; color: #9AA7B4; display: block; margin-bottom: 4px">LESSON</span>Plan electrical integration from week one. A mechanism nobody can power up can't be tested.</div>
 </div>
 </article>
 
@@ -149,11 +149,11 @@ img{display:block}
 <article style="padding-bottom: 24px">
 <div style="display: flex; flex-wrap: wrap; gap: 40px; margin-bottom: 32px">
 <div style="flex: 1 1 440px; min-width: 0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">P-05 · HANDS-ON · INDIVIDUAL</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">OUTSIDE THE CLASSROOM · HANDS-ON</div>
 <h3 style="margin: 12px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; line-height: 1.15">Automotive Maintenance &amp; Diagnostics</h3>
 <p style="margin: 0 0 20px; color: #FF7A1A; font-weight: 500">My role: did every removal, inspection and electrical check myself</p>
 </div>
-<p style="flex: 1 1 440px; min-width: 0; margin: 0; color: #C3CCD6; align-self: end">Working on cars is where I practice the same skills as my design projects: take a drivetrain apart in the right order, inspect what actually failed, and trace an electrical fault instead of guessing. Here I replaced the CV axles on a hybrid and traced an electrical fault through the battery and fuse panel.</p>
+<p style="flex: 1 1 440px; min-width: 0; margin: 0; color: #C3CCD6; align-self: end">I work on cars on my own time. On a hybrid I replaced the CV axles and traced an electrical fault through the battery and fuse panel. It keeps my hands on real drivetrains and real wiring.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px">
 <img loading="lazy" src="car-hero.jpg" alt="Car on jack stands with front wheel, rotor and CV axles removed" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541">
