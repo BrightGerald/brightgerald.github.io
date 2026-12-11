@@ -84,10 +84,14 @@ img{display:block}
 <img loading="lazy" src="tray-cad.jpg" alt="SOLIDWORKS model of the differential drive tray with two wheels and a caster" style="width: 100%; aspect-ratio: 1123 / 601; object-fit: cover">
 </figure>
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">FIG. 02 · Drive tray in SOLIDWORKS, CAD by me</div>
+<figure style="margin: 0; border: 1px solid #2B3541; border-radius: 8px; overflow: hidden; background: #161B22">
+<img loading="lazy" src="drivetrain-built.jpg" alt="The built drivetrain base: plywood plate with both gearmotor wheel modules and the swivel caster" style="width: 100%; aspect-ratio: 1200 / 1142; object-fit: cover">
+</figure>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">FIG. 03 · The built base: both wheel modules and the caster on the plywood plate</div>
 <dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: #222A33; border: 1px solid #222A33; border-radius: 8px; overflow: hidden; font-size: 14px">
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">MOTOR</dt><dd style="margin: 4px 0 0">DFRobot 634, 43.8:1, 251 RPM, 12 V</dd></div>
-<div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">TORQUE NEEDED vs STALL</dt><dd style="margin: 4px 0 0">0.8 N·m worst case per wheel vs 1.76 N·m stall</dd></div>
-<div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">SPEED</dt><dd style="margin: 4px 0 0">Target ≥ 1 ft/s; about 2.3 ft/s under worst-case load (5.4 ft/s no-load)</dd></div>
+<div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">TORQUE NEEDED vs STALL (CALCULATED)</dt><dd style="margin: 4px 0 0">0.8 N·m worst case per wheel vs 1.76 N·m stall</dd></div>
+<div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">SPEED (CALCULATED)</dt><dd style="margin: 4px 0 0">Target ≥ 1 ft/s. Calculated: about 2.3 ft/s under worst-case load, 5.4 ft/s no-load</dd></div>
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">DRIVERS</dt><dd style="margin: 4px 0 0">2× BTS7960 with an Arduino Uno</dd></div>
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">WHEELS</dt><dd style="margin: 4px 0 0">125 mm printed rims, TPU tires</dd></div>
 <div style="background: #131820; padding: 14px 16px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #9AA7B4; letter-spacing: 0.08em">BASE</dt><dd style="margin: 4px 0 0">12 × 18 in plywood, McMaster caster</dd></div>
@@ -101,7 +105,7 @@ img{display:block}
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">P-02 · MAR – JUN 2026 · JUNIOR DESIGN, TEAM</div>
 <h3 style="margin: 12px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; line-height: 1.15">Robotic Scrap Sorter Arm</h3>
 <p style="margin: 0 0 20px; color: #FF7A1A; font-weight: 500">My role: lead mechanical, actuation design, GD&amp;T drawings and BOM</p>
-<p style="margin: 0; color: #C3CCD6">An arm that picks up scrap pieces and sorts them by position. It works in cylindrical coordinates: rotate, lift, extend. That keeps the mechanism simple and the moves repeatable.</p>
+<p style="margin: 0; color: #C3CCD6">An arm that picks up scrap pieces and sorts them by position. It moves on two axes: the turntable rotates and the lead screw lifts the arm. The arm is a fixed length and doesn't extend, which keeps the mechanism simple and the moves repeatable.</p>
 </div>
 <ul style="flex: 1 1 440px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; color: #C3CCD6">
 <li style="padding-left: 22px; position: relative"><span style="position: absolute; left: 0; color: #FF7A1A">→</span>Built around a 3D-printed turntable, dual guide shafts and a lead-screw lift.</li>
@@ -111,6 +115,7 @@ img{display:block}
 </ul>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<figure style="margin: 0"><img loading="lazy" src="sorter-full.jpg" alt="The full scrap sorter arm built in the lab" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">The built sorter arm in the lab</figcaption></figure>
 <figure style="margin: 0"><img loading="lazy" src="sorter-base.jpg" alt="Turntable base with stepper motor and lead screw" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Turntable base, stepper and lead screw</figcaption></figure>
 <figure style="margin: 0"><img loading="lazy" src="sorter-column.jpg" alt="Lead screw column and carriage showing full vertical travel" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Lead-screw column and carriage</figcaption></figure>
 <figure style="margin: 0; grid-column: 1 / -1; min-width: 0"><div style="background: #F1F4F7; border-radius: 8px; border: 1px solid #2B3541; overflow: hidden"><img loading="lazy" src="sorter-rotation-cad.jpg" alt="Rotation model of the sorter turntable in SOLIDWORKS, solid view and wireframe view" style="width: 100%; aspect-ratio: 1600 / 760; object-fit: contain"></div><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Rotation model, solid vs wireframe. I check the wireframe to make sure the insides fit before printing.</figcaption></figure>
@@ -118,17 +123,17 @@ img{display:block}
 </article>
 
 <article style="display: flex; flex-wrap: wrap; gap: 40px; padding-bottom: 80px; margin-bottom: 80px; border-bottom: 1px solid #222A33">
-<div style="flex: 1 1 300px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-content: start">
-<img loading="lazy" src="cleaner-exterior.jpg" alt="Carpet cleaner prototype in its clear enclosure with the vacuum hose inside" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541">
-<img loading="lazy" src="cleaner-fan.jpg" alt="Inside the prototype: fan, vacuum hose and wiring in the chassis" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541">
-</div>
 <div style="flex: 1 1 480px; min-width: 0">
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9AA7B4">P-03 · APR – JUN 2025 · DESIGN PROJECT, TEAM</div>
 <h3 style="margin: 12px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 34px; line-height: 1.15">Small-Scale Carpet Cleaner</h3>
 <p style="margin: 0 0 20px; color: #FF7A1A; font-weight: 500">My role: belt drive design, mechanical prototype build</p>
 <p style="margin: 0 0 16px; color: #C3CCD6">A low-cost spot cleaner in a compact box chassis. My part was the mechanical side: a belt-driven brush, the vacuum path and the chassis layout, all packed into a small footprint.</p>
 <p style="margin: 0 0 20px; color: #C3CCD6">I worked through belt ratios in SOLIDWORKS to get more brush torque, and laid out the vacuum path and seals to fit the package. The mechanical build came together, but the electrical was never integrated, so the full system could not be powered up and tested by the deadline.</p>
-<div style="padding: 16px 18px; border-left: 3px solid #FF7A1A; background: #131820; border-radius: 0 6px 6px 0; font-size: 15px; color: #C3CCD6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.08em; color: #9AA7B4; display: block; margin-bottom: 4px">LESSON</span>Plan electrical integration from week one. A mechanism nobody can power up can't be tested.</div>
+<div style="padding: 16px 18px; border-left: 3px solid #FF7A1A; background: #131820; border-radius: 0 6px 6px 0; font-size: 15px; color: #C3CCD6"><span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.08em; color: #9AA7B4; display: block; margin-bottom: 4px">LESSON</span> <br>Plan electrical integration from week one. A mechanism nobody can power up can't be tested.</div>
+<div style="margin-top: 24px; max-width: 560px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<figure style="margin: 0"><img loading="lazy" src="cleaner-exterior.jpg" alt="Carpet cleaner prototype in its clear enclosure with the vacuum hose inside" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Prototype in its clear enclosure</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="cleaner-fan.jpg" alt="Inside the prototype: fan, vacuum hose and wiring in the chassis" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Inside: fan, vacuum hose and wiring</figcaption></figure>
+</div>
 </div>
 </article>
 
@@ -172,11 +177,11 @@ img{display:block}
 <p style="flex: 1 1 440px; min-width: 0; margin: 0; color: #C3CCD6; align-self: end">I work on cars on my own time. On a hybrid I replaced the CV axles and traced an electrical fault through the battery and fuse panel. It keeps my hands on real drivetrains and real wiring.</p>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px">
-<img loading="lazy" src="car-hero.jpg" alt="Car on jack stands with front wheel, rotor and CV axles removed" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541">
-<img loading="lazy" src="car-hub.jpg" alt="Wheel hub and steering knuckle with the axle removed" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541">
-<img loading="lazy" src="car-cv-a.jpg" alt="Old and replacement CV axles side by side" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541">
-<img loading="lazy" src="car-battery-terminal.jpg" alt="Battery terminal close-up during inspection" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541">
-<img loading="lazy" src="car-fuse.jpg" alt="Fuse panel and wiring checked while tracing a fault" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541">
+<figure style="margin: 0"><img loading="lazy" src="car-hero.jpg" alt="Car on jack stands with front wheel, rotor and CV axles removed" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Car on jack stands, wheel and axle off</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="car-hub.jpg" alt="Wheel hub and steering knuckle with the axle removed" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Hub and steering knuckle, axle removed</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="car-cv-a.jpg" alt="Old and replacement CV axles side by side" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Old and new CV axles side by side</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="car-battery-terminal.jpg" alt="Battery terminal close-up during inspection" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Checking the battery terminal</figcaption></figure>
+<figure style="margin: 0"><img loading="lazy" src="car-fuse.jpg" alt="Fuse panel and wiring checked while tracing a fault" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; border: 1px solid #2B3541"><figcaption style="margin-top: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">Fuse panel while tracing the fault</figcaption></figure>
 </div>
 </article>
 </main>
@@ -206,7 +211,7 @@ img{display:block}
 <div style="flex: 1 1 360px; min-width: 0; border: 1px solid #FF7A1A; border-radius: 8px; padding: 24px; background: #131820">
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FF7A1A; letter-spacing: 0.1em">CERTIFICATION</div>
 <p style="margin: 10px 0 6px; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">Certified SOLIDWORKS Associate (CSWA)</p>
-<p style="margin: 0; color: #C3CCD6">Dassault Systèmes, October 2026. Industry exam in 3D modeling, assemblies and drawings, the same skills behind every project here.</p>
+<p style="margin: 0; color: #C3CCD6">Dassault Systèmes, October 2026. Score 225/240 (165 to pass). Credential ID C-Z875WQUEX9. Industry exam in 3D modeling, assemblies and drawings, the same skills behind every project here.</p>
 </div>
 <div style="flex: 1 1 360px; min-width: 0; border: 1px solid #2B3541; border-radius: 8px; padding: 24px; background: #131820">
 <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4; letter-spacing: 0.1em">EDUCATION</div>
@@ -226,7 +231,7 @@ img{display:block}
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="mailto:brightakpablie87@gmail.com" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #FF7A1A; color: #0E1116; font-weight: 600; border-radius: 6px">brightakpablie87@gmail.com</a>
 <a href="https://linkedin.com/in/brightakp" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #3A4552; color: #E6EDF3; border-radius: 6px">linkedin.com/in/brightakp</a>
-<a href="tel:+12068805861" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #3A4552; color: #E6EDF3; border-radius: 6px">(206) 880-5861</a>
+<a href="Bright-Akpablie-Resume.pdf" download style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #3A4552; color: #E6EDF3; border-radius: 6px">Download resume (PDF)</a>
 </div>
 <p style="margin: 64px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9AA7B4">All photos and CAD on this page are my own work. © 2026 Bright Akpablie</p>
 </div>
